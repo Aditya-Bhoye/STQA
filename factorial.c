@@ -1,12 +1,8 @@
 #include<stdio.h>
-
-void main()
-{
+void main(){
     int n,i,fact=1;
-
     printf("Enter number:");
     scanf("%d",&n);
-
     if(n<0)
     {
         printf("Negative number");
@@ -17,12 +13,10 @@ void main()
         {
             fact=fact*i;
         }
-
         if(fact>100)
             printf("Large factorial");
         else
             printf("Small factorial");
     }
-
     printf("Done");
 }
